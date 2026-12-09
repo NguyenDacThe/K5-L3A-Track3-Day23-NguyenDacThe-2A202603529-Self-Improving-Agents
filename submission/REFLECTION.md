@@ -22,4 +22,6 @@
 
    Ở CP4, Codex triển khai gate, chạy 40 cặp val và đối chiếu các dòng trace với ledger. Codex kiểm tra test công khai và chạy gate hai lần để xác nhận mã thoát và tệp JSON trùng khớp.
 
+   Ở CP5, Codex triển khai registry, chạy kiểm thử release và rollback trên workspace tạm rồi chạy diễn tập rollback của lab. Codex đối chiếu manifest, checksum state và memory, con trỏ ACTIVE và commit trong FREEZE.
+
    _(điền)_
