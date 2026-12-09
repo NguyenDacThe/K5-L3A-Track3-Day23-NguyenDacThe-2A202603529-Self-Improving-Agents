@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Dùng bộ ngưỡng mẫu của lab. Trên 40 cặp, yêu cầu tăng ròng ít nhất 4 bài (+10 điểm phần trăm) và cho phép tối đa 2 hồi quy. Không cho phép hồi quy protected hay lỗi nghiêm trọng. Mức tăng token tối đa 20% giới hạn chi phí context. Luôn báo p-value và CI 90% để thể hiện độ bất định, với alpha = 0,10 và không dùng ý nghĩa thống kê làm điều kiện của gate. Registry yêu cầu smoke đạt 3/3. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng

@@ -16,4 +16,6 @@
    - So điểm held-out của v0 và ứng viên với val: có dấu hiệu overfit không? Chưa có kết quả thì ghi CHƯA ĐO.
    - Khai báo dùng AI: công cụ, mục đích, phần đã dùng, cách tự kiểm. Không dùng thì ghi rõ.
 
+   Codex đã dùng để cài môi trường, chạy baseline dev, triển khai gom cụm và guard, ghi giả thuyết từ trace và issue dev, rồi ghi và khóa ngưỡng mẫu. Codex chạy lại analyze để kiểm cụm và giả thuyết giữ nguyên, đồng thời chạy check CP1, prereg verify và check CP2.
+
    _(điền)_
