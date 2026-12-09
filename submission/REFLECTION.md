@@ -18,4 +18,6 @@
 
    Codex đã dùng để cài môi trường, chạy baseline dev, triển khai gom cụm và guard, ghi giả thuyết từ trace và issue dev, rồi ghi và khóa ngưỡng mẫu. Codex chạy lại analyze để kiểm cụm và giả thuyết giữ nguyên, đồng thời chạy check CP1, prereg verify và check CP2.
 
+   Ở CP3, Codex triển khai proposer và viết ý tưởng dựa trên trace, issue và mã nguồn của ba tác vụ chia lô thuộc dev. Codex đối chiếu từng câu với yêu cầu dev, kiểm tra diff và hai dự đoán, rồi chạy lock và check CP3.
+
    _(điền)_
