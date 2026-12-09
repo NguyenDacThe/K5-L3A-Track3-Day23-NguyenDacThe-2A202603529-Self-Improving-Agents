@@ -20,4 +20,6 @@
 
    Ở CP3, Codex triển khai proposer và viết ý tưởng dựa trên trace, issue và mã nguồn của ba tác vụ chia lô thuộc dev. Codex đối chiếu từng câu với yêu cầu dev, kiểm tra diff và hai dự đoán, rồi chạy lock và check CP3.
 
+   Ở CP4, Codex triển khai gate, chạy 40 cặp val và đối chiếu các dòng trace với ledger. Codex kiểm tra test công khai và chạy gate hai lần để xác nhận mã thoát và tệp JSON trùng khớp.
+
    _(điền)_
