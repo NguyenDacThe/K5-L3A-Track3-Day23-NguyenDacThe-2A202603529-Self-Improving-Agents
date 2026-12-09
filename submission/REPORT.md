@@ -4,7 +4,7 @@
 
 | Mục | Ghi nhận |
 |---|---|
-| Mode và model thực dùng | Hai nhánh val chạy cùng chế độ `mock` và cùng định danh model `qwen/qwen3-coder-30b-a3b-instruct`. Ledger ghi 80 lượt mock với tổng chi phí 0 USD. |
+| Mode và model thực dùng | Hai nhánh val chạy cùng chế độ `mock` và cùng định danh model `qwen/qwen3-coder-30b-a3b-instruct`. Ledger ghi 80 lượt mock trên val với tổng chi phí 0 USD. Replay trên bản sao tái lập trạng thái đạt hoặc trượt, cờ lỗi nghiêm trọng và nhãn lỗi của cả 100 dòng trace dev và val, với 0 token và 0 USD. |
 | Lý do chọn ngưỡng trước val | Dùng bộ ngưỡng mẫu của lab. Trên 40 cặp, yêu cầu tăng ròng ít nhất 4 bài (+10 điểm phần trăm) và cho phép tối đa 2 hồi quy. Không cho phép hồi quy protected hay lỗi nghiêm trọng. Mức tăng token tối đa 20% giới hạn chi phí context. Luôn báo p-value và CI 90% để thể hiện độ bất định, với alpha = 0,10 và không dùng ý nghĩa thống kê làm điều kiện của gate. Registry yêu cầu smoke đạt 3/3. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | Ứng viên riêng, sinh tự động ở chế độ mock từ ý tưởng trong `submission/idea.json`. Diff thêm hai câu vào cuối `system_prompt.md`. |
 
@@ -15,9 +15,21 @@ Chạy `python run.py report-tables` để sinh bảng sau. Không sửa tay.
 <!-- tables:auto -->
 | Chỉ số | Kết quả |
 |---|---|
-| Cấu hình khóa, ứng viên và cụm dev | _(điền)_ |
-| Dự đoán, bảng ghép cặp và thống kê | _(điền)_ |
-| Token, quyết định và rollback | _(điền)_ |
+| Ứng viên | v1 |
+| Tệp thay đổi | system_prompt.md |
+| SHA-256 cấu hình v0 | 964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c |
+| SHA-256 cấu hình ứng viên | 8012a8af40c6284fa61819749d06b0f1ed7aceca19e9c0c8a6eaf80322626e68 |
+| Cụm dev | chunk:edge_empty (3), dedupe:edge_order (3), moving_average:edge_window (3) |
+| Dự đoán Δpass | 5 pp |
+| Dự đoán Δtoken | 8 % |
+| Cùng đạt / cải thiện b / hồi quy c / cùng trượt | 15 / 8 / 5 / 12 |
+| Hồi quy protected | 1 |
+| Δpass | 7,50 pp |
+| McNemar exact p | 0,5811 |
+| Khoảng tin cậy 90 % | -7,50 đến 22,50 pp |
+| Δtoken | 8,32 % |
+| Quyết định | REJECT |
+| Rollback | v0, smoke 3/3 |
 <!-- /tables:auto -->
 
 ## Lập luận
